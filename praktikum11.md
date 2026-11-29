@@ -40,9 +40,15 @@ Ruuter 2:
 
 
 
-Vastus küsimusele: ruuter 2 teab ainult kahte võrku, millega ta on otse ühendatud. Aadress 8.8.8.8 ei kuulu kumbagi neist ja ruuter2-l pole default route'i, mis ütleks kuhu tundmatud paketid saata. Seepärast ei tea ruuter2, kuhu paketti saata, ja annab vea " Network is unreachable"
+Vastus küsimusele: ruuter 2 teab ainult kahte võrku, millega ta on otse ühendatud. Aadress 8.8.8.8 ei kuulu kumbagi neist ja ruuter2-l pole default route'i, mis ütleks kuhu tundmatud paketid saata. Seepärast ei tea ruuter2, kuhu paketti saata, ja annab vea " Network is unreachable".
 
 
 # ülesanne 11 - 3:
 
 # ülesanne 11 - 4: 
+
+
+
+
+<img width="320" height="307" alt="ülesanne 11-4" src="https://github.com/user-attachments/assets/81a6bac9-b12b-490a-9a65-d191b46b19e0" />
+
