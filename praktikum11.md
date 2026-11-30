@@ -1,5 +1,10 @@
 # Praktikum 11
 
+
+Operatsioonisüsteemide kursuse 11. praktikumis ehitasin Virtualboxis kolmest Linuxi virtuaalmasinast väikese võrgu. Andsin masinatele staatilised IP-aadressid ning kontrollisin käsuga ping, kas masinad on üksteisega ühenduses. Seejärel lisasin marsruudid ja lülitasin ruuterites sisse pakettide edastamise, et paketid liiguksid võrkude vahel. Masinas ruuter1 lülitasin sisse NAT-i, et vastused internetist jõuaksid tagasi. Lõpuks seadistasin kliendile DNS-i ja jälgisin käsuga mtr paketi teekonda läbi mõlema ruuteri internetti.
+
+
+
 # ülesanne 11 - 1:
 
 | Masin | Liides | IP / prefiks | Võrgumask | Võrguaadress | Leviaadress |
