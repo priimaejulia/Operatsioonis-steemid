@@ -11,6 +11,12 @@
 | klient | eth0 | 192.168.22.66/26 | 255.255.255.192 | 192.168.22.64 | 192.168.22.127 |
 
 
+
+
+<img width="989" height="303" alt="Kuvatõmmis 2026-11-30 145209" src="https://github.com/user-attachments/assets/059a7a63-b0f3-4808-9f8d-e1d06c2368f0" />
+
+
+
 # ülesanne 11 - 2: 
 
 Ruuter 1: 
@@ -47,7 +53,7 @@ Vastus küsimusele: ruuter 2 teab ainult kahte võrku, millega ta on otse ühend
 
 # ülesanne 11 - 3:
 
-Ilma NAT - ita saatsid ruuter2 ja klient omapaketid internetti oma privaatse IP -aadressiga ( nt 192.168.22.66). Internet ja Virtualboxi NAT - võrk ei tea, et need aadressid asuvad ruuter1 taga, seega ei leidnud vastusaketid teed tagasi ja läskid jaduma. NAT ( MASQUERADE) asendab väljuvate pakettide saatja aadressi ruuter1 enda välise aadressiga (10.0.21.3), mistõttu vastused tulevad ruuter1- le, kes saadab need edasi õigele sisevõrgu masinale. 
+Ilma NAT - ita saatsid ruuter2 ja klient oma paketid internetti oma privaatse IP -aadressiga ( nt 192.168.22.66). Internet ja Virtualboxi NAT - võrk ei tea, et need aadressid on ruuter1 omad, seega ei leidnud vastuspaketid teed tagasi ja läksid jaduma. NAT ( MASQUERADE) asendab väljuvate pakettide saatja aadressi ruuter1 enda välise aadressiga (10.0.21.3), mistõttu vastused tulevad ruuter1- le, kes saadab need edasi õigele sisevõrgu masinale. 
 
 
 # ülesanne 11 - 4: 
