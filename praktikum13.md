@@ -19,3 +19,13 @@
 
 <img width="535" height="357" alt="ülesanne13-6" src="https://github.com/user-attachments/assets/d42c61dc-0012-4546-af79-49edfe57ef9d" />
 
+
+# ülesanne 13-7
+
+<img width="950" height="593" alt="ülesanne13-7a" src="https://github.com/user-attachments/assets/93edc600-19b9-46b7-a0d8-75dfd685c64c" />
+
+<img width="953" height="592" alt="ülesanne13-7b" src="https://github.com/user-attachments/assets/035253e1-3111-434c-a234-5142938b026a" />
+
+
+
+
