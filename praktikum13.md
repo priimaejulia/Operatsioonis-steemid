@@ -10,3 +10,4 @@
 
 
 # ülesanne 13-5
+<img width="958" height="559" alt="ülesanne13-5" src="https://github.com/user-attachments/assets/bce72901-002c-4e44-baf9-c874167b2a41" />
