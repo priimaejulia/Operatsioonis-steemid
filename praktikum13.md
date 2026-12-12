@@ -1,5 +1,8 @@
 # Praktikum nr 13
 
+Operatsioonisüsteemide kursuse 13. praktikumis 
+
+
 # ülesanded 13-1 kuni 13-3:
 
 <img width="548" height="570" alt="ülesanne 13-1" src="https://github.com/user-attachments/assets/64beeef2-3d09-4c1d-b006-718a6f44c543" />
