@@ -120,7 +120,14 @@ echo "9^5 = $(aste 9 5)"
 
 # ülesanne 13-9 
 
+
+
+
+
 <img width="640" height="461" alt="ülesanne 13-9" src="https://github.com/user-attachments/assets/a2f2f319-acae-453c-a668-fbcc93dd9015" />
+
+
+
 
 
 <img width="739" height="681" alt="ülesanne 13 9bb" src="https://github.com/user-attachments/assets/f2f347e4-82a6-4819-b7f7-faba8a9c961d" />
