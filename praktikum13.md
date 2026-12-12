@@ -28,4 +28,7 @@
 
 
 
+# ülesanne 13-8
 
+
+<img width="597" height="461" alt="ülesanne 18-8" src="https://github.com/user-attachments/assets/e714e021-fb9b-41ab-8ea4-297cc5da74a4" />
