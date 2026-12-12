@@ -1,6 +1,6 @@
 # Praktikum nr 13
 
-Operatsioonisüsteemide kursuse 13. praktikumis 
+Operatsioonisüsteemide kursuse 13. praktikumis kirjutasin Linuxi käsureaskripte. Lisaks kasutasin tehisaru: Gemini lahendas 7. ülesande, ShellCheckiga parandasin vigase skripti ja Ollamaga käivitasin oma virtuaalmasinas lokaalse keelemudeli. 
 
 
 # ülesanded 13-1 kuni 13-3:
