@@ -1,1 +1,17 @@
+# Praktikum 15
 
+
+# ülesanne 15-1:
+
+<img width="1273" height="254" alt="ülesanne15-1o" src="https://github.com/user-attachments/assets/5b225e52-0267-4f82-9aaf-7456b2cde6d5" />
+
+
+
+
+# ülesanne 15-2:
+
+
+<img width="1074" height="491" alt="ülesanne15-2" src="https://github.com/user-attachments/assets/2637bed8-dbd5-419e-99c7-2d06092ea10d" />
+
+
+# ülesanne 15-3
