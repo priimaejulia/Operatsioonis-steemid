@@ -29,3 +29,14 @@
 # ülesanne 15-5:
 
 <img width="1304" height="782" alt="image" src="https://github.com/user-attachments/assets/2f91c4e4-9668-4ffd-aa96-91ecdf79f0d3" />
+
+
+# ülesanne 15-6:
+
+```bash
+git clone https://github.com/AndresNamm/accident.git
+cd accident
+find . -name "puhkus*.md" -size +0 -exec grep -H "" {} +
+```
+
+<img width="959" height="622" alt="image" src="https://github.com/user-attachments/assets/81780c1b-e19f-4a70-87e0-0156fe362804" />
