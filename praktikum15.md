@@ -23,4 +23,4 @@
 # ülesanne 15-4:
 
 
-<img width="1905" height="1054" alt="image" src="https://github.com/user-attachments/assets/b2d7755e-25bf-411e-8760-f678c3c3c81a" />
+<img width="1907" height="1063" alt="image" src="https://github.com/user-attachments/assets/ce977957-1dbd-4f57-b1d6-ece9f6a0bea4" />
