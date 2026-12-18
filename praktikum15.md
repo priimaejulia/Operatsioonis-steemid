@@ -24,3 +24,8 @@
 
 
 <img width="1907" height="1063" alt="image" src="https://github.com/user-attachments/assets/ce977957-1dbd-4f57-b1d6-ece9f6a0bea4" />
+
+
+# ülesanne 15-5:
+
+<img width="1304" height="782" alt="image" src="https://github.com/user-attachments/assets/2f91c4e4-9668-4ffd-aa96-91ecdf79f0d3" />
