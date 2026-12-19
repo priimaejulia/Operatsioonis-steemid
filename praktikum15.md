@@ -32,6 +32,7 @@
 
 
 # ülesanne 15-6:
+Skript:
 
 ```bash
 git clone https://github.com/AndresNamm/accident.git
