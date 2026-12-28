@@ -1,6 +1,6 @@
 # Praktikum 15
 
-Operatsioonisüsteemide kursuse 15. praktikumis lõin Azure'i pilves Windows 11 Pro virtuaalmasina, andsin sellele DNS-nime ja ühendusin sellega RDP, Powershell Remontingu ja SSH kaudu. Pilvemasinasse paigaldasin WSL 2 koos Debianiga ja jõudsin oma arvutist ühe käsuga (ssh -J) läbi Windowsi otse Debiani käsureale, kus leidsin find ja grep abil repositooriumi paljude failide seast peidetud paroolid. Lõpuks uurisin kulusid: praktikum maksis 10,01 €, millest suurema osa moodustas ketas. 
+Operatsioonisüsteemide kursuse 15. praktikumis lõin Azure'i pilves Windows 11 Pro virtuaalmasina, andsin sellele DNS-nime ja ühendusin sellega RDP, Powershell Remotingu ja SSH kaudu. Pilvemasinasse paigaldasin WSL 2 koos Debianiga ja jõudsin oma arvutist ühe käsuga (ssh -J) läbi Windowsi otse Debiani käsureale, kus leidsin find ja grep abil repositooriumi paljude failide seast peidetud paroolid. Lõpuks uurisin kulusid: praktikum maksis 10,01 €, millest suurema osa moodustas ketas. 
 
 
 # ülesanne 15-1:
@@ -47,4 +47,10 @@ find . -name "puhkus*.md" -size +0 -exec grep -H "" {} +
 
 # vabatahtlik ülesanne 15-7:
 
-Praktikumi 15 tegemiseks kulus detsembris kokku 10,01 eurot. Suurema osa kulust moodustas ketas, mitte masina töötamine. Kui masin peatada ( Stop -> Stopped ( deallocated)), lõpeb ainult arvutusaja arvestus, ketta ja avaliku IP-aadressi eest makstakse edasi. 
+Praktikumi 15 tegemiseks kulus detsembris kokku 10,01 eurot. Suurema osa kulust moodustas ketas, mitte masina töötamine. Kui masin peatada ( Stop -> Stopped (deallocated)), lõpeb ainult arvutusaja arvestus, ketta ja avaliku IP-aadressi eest makstakse edasi. 
+
+| Teenus                              | Kulu |
+| Storage (Premium SSD ketas)         | 8,25 € |
+| Virtual Network (avalik IP-aadress) | 1,42 € |
+| Virtual Machines (arvutusaeg)       | 0,34 € |
+| Bandwidth (võrguliiklus)            | < 0,01 € |
