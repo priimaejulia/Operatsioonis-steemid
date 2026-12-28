@@ -41,3 +41,8 @@ find . -name "puhkus*.md" -size +0 -exec grep -H "" {} +
 ```
 
 <img width="959" height="622" alt="image" src="https://github.com/user-attachments/assets/81780c1b-e19f-4a70-87e0-0156fe362804" />
+
+
+# vabatahtlik ülesanne 15-7:
+
+Praktikumi 15 tegemiseks kulus detsembris kokku 10,01 eurot. Suurema osa kulust moodustas ketas, mitte masina töötamine. Kui masin peatada ( Stop -> Stopped ( deallocated)), lõpeb ainult arvutusaja arvestus, ketta ja avaliku IP-aadressi eest makstakse edasi. 
