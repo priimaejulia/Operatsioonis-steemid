@@ -49,8 +49,11 @@ find . -name "puhkus*.md" -size +0 -exec grep -H "" {} +
 
 Praktikumi 15 tegemiseks kulus detsembris kokku 10,01 eurot. Suurema osa kulust moodustas ketas, mitte masina töötamine. Kui masin peatada ( Stop -> Stopped (deallocated)), lõpeb ainult arvutusaja arvestus, ketta ja avaliku IP-aadressi eest makstakse edasi. 
 
-| Teenus                              | Kulu |
-| Storage (Premium SSD ketas)         | 8,25 € |
+| Teenus | Kulu |
+|---|---|
+| Storage (Premium SSD ketas) | 8,25 € |
 | Virtual Network (avalik IP-aadress) | 1,42 € |
-| Virtual Machines (arvutusaeg)       | 0,34 € |
-| Bandwidth (võrguliiklus)            | < 0,01 € |
+| Virtual Machines (arvutusaeg) | 0,34 € |
+| Bandwidth (võrguliiklus) | < 0,01 € |
+
+<img width="952" height="475" alt="image" src="https://github.com/user-attachments/assets/1508299b-fe2f-4002-8060-82253836e04a" />
