@@ -1,6 +1,6 @@
 # Praktikum 15
 
-Operatsioonisüsteemide kursuse 15. praktikumis lõin Azure'i pilves Windows 11 Pro virtuaalmasina, andsin sellele DNS-nime ja ühendusin sellega RDP, Powershell Remotingu ja SSH kaudu. Pilvemasinasse paigaldasin WSL 2 koos Debianiga ja jõudsin oma arvutist ühe käsuga (ssh -J) läbi Windowsi otse Debiani käsureale, kus leidsin find ja grep abil repositooriumi paljude failide seast peidetud paroolid. Lõpuks uurisin kulusid: praktikum maksis 10,01 €, millest suurema osa moodustas ketas. 
+Operatsioonisüsteemide kursuse 15. praktikumis lõin Azure'i pilves Windows 11 Pro virtuaalmasina, andsin sellele DNS-nime ja ühendusin sellega RDP, PowerShell Remotingu ja SSH kaudu. Pilvemasinasse paigaldasin WSL 2 koos Debianiga ja jõudsin oma arvutist ühe käsuga (ssh -J) läbi Windowsi otse Debiani käsureale, kus leidsin find ja grep abil repositooriumi paljude failide seast peidetud paroolid. Lõpuks uurisin kulusid: praktikum maksis 10,01 €, millest suurema osa moodustas ketas. 
 
 
 # ülesanne 15-1:
@@ -41,6 +41,8 @@ git clone https://github.com/AndresNamm/accident.git
 cd accident
 find . -name "puhkus*.md" -size +0 -exec grep -H "" {} +
 ```
+Käsk leidis paroolid `parool1` ja `parool2`. Mõlemad on failis `puhkus300.md`.
+
 
 <img width="959" height="622" alt="image" src="https://github.com/user-attachments/assets/81780c1b-e19f-4a70-87e0-0156fe362804" />
 
