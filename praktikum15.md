@@ -1,6 +1,6 @@
 # Praktikum 15
 
-Operatsioonisüsteemide kursuse 15. praktikumis lõin Azure'i pilves Windows 11 Pro virtuaalmasina, andsin sellele DNS-nime ja ühendusin sellega RDP, Powershell Remontingu ja SSH kaudu. Pilvemasinasse paigaldasin WSL 2 koos Debianiga ja jõudsin oma arvutist ühe käsuga (ssh -J) läbi Windowsi otse Debiani käsureale, kus leidsin find ja grep abil repositooriumi paljude failide seast peidetud paroolid. Lõpuks uurisin kulusid: praktikum maksis 10,01 €, millest suurema osa moodustas ketas, sest selle eest makstakse ka siis, kui masin on peatatud.
+Operatsioonisüsteemide kursuse 15. praktikumis lõin Azure'i pilves Windows 11 Pro virtuaalmasina, andsin sellele DNS-nime ja ühendusin sellega RDP, Powershell Remontingu ja SSH kaudu. Pilvemasinasse paigaldasin WSL 2 koos Debianiga ja jõudsin oma arvutist ühe käsuga (ssh -J) läbi Windowsi otse Debiani käsureale, kus leidsin find ja grep abil repositooriumi paljude failide seast peidetud paroolid. Lõpuks uurisin kulusid: praktikum maksis 10,01 €, millest suurema osa moodustas ketas. 
 
 
 # ülesanne 15-1:
